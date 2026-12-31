@@ -1,0 +1,29 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+FC1165D6ACFA579403D833F8 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/FitApp.swift"; sourceTree = "SOURCE_ROOT"; };
+CA1E522EA285FB43270C1CBD = { isa = PBXBuildFile; fileRef = FC1165D6ACFA579403D833F8; };
+AF01358B72B280A68D646607 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/ChatGPTConnection.swift"; sourceTree = "SOURCE_ROOT"; };
+A2E74E4968FD1C1A33FC9913 = { isa = PBXBuildFile; fileRef = AF01358B72B280A68D646607; };
+F1F3C7293D9E623414C41E77 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Core/Models.swift"; sourceTree = "SOURCE_ROOT"; };
+D1FD8F1A19AF11EA687407BC = { isa = PBXBuildFile; fileRef = F1F3C7293D9E623414C41E77; };
+2558B1DE83077A7864509ECD = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/FitViews.swift"; sourceTree = "SOURCE_ROOT"; };
+7EF3D9BF52246B75E20BC730 = { isa = PBXBuildFile; fileRef = 2558B1DE83077A7864509ECD; };
+B689E6DADDF9798236341AFC = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Core/OAuthContract.swift"; sourceTree = "SOURCE_ROOT"; };
+10156B4CE906C9F377BA2DF4 = { isa = PBXBuildFile; fileRef = B689E6DADDF9798236341AFC; };
+E3EE7AD6D6D62763FC69CFC8 = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "App/Assets.xcassets"; sourceTree = "SOURCE_ROOT"; };
+BC3C48D176B62E961F1AD512 = { isa = PBXBuildFile; fileRef = E3EE7AD6D6D62763FC69CFC8; };
+38A007151ABE87CC01A5B6E9 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = fitfood.app; sourceTree = BUILT_PRODUCTS_DIR; };
+FBDC4F23F93125BBEEAE800C = { isa = PBXGroup; children = (38A007151ABE87CC01A5B6E9,); name = Products; sourceTree = "<group>"; };
+64292B1C2B2E13EAD8788FC8 = { isa = PBXGroup; children = (FC1165D6ACFA579403D833F8, AF01358B72B280A68D646607, F1F3C7293D9E623414C41E77, 2558B1DE83077A7864509ECD, B689E6DADDF9798236341AFC, E3EE7AD6D6D62763FC69CFC8, FBDC4F23F93125BBEEAE800C,); sourceTree = "<group>"; };
+BCE16DD0260827ECF338C787 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (CA1E522EA285FB43270C1CBD, A2E74E4968FD1C1A33FC9913, D1FD8F1A19AF11EA687407BC, 7EF3D9BF52246B75E20BC730, 10156B4CE906C9F377BA2DF4,); runOnlyForDeploymentPostprocessing = 0; };
+0189424A5A60FED329FA868E = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (BC3C48D176B62E961F1AD512,); runOnlyForDeploymentPostprocessing = 0; };
+7561BFB015D8F536760CB671 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+A5B807C14840D402FB18504C = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; };
+B9C3D9F7698D5A4A74B8CD8E = { isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_NAME = fitfood; PRODUCT_BUNDLE_IDENTIFIER = org.fitfood.community; INFOPLIST_FILE = App/Info.plist; GENERATE_INFOPLIST_FILE = NO; TARGETED_DEVICE_FAMILY = 1; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; }; };
+D5BBF416BE741FE12D902D89 = { isa = XCBuildConfiguration; name = Release; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; };
+9C26231157F80DE209CE8B3D = { isa = XCBuildConfiguration; name = Release; buildSettings = { PRODUCT_NAME = fitfood; PRODUCT_BUNDLE_IDENTIFIER = org.fitfood.community; INFOPLIST_FILE = App/Info.plist; GENERATE_INFOPLIST_FILE = NO; TARGETED_DEVICE_FAMILY = 1; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-O"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; }; };
+01DF1D3A7F02866ECA6BB742 = { isa = XCConfigurationList; buildConfigurations = (A5B807C14840D402FB18504C, D5BBF416BE741FE12D902D89,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+8D8B67C81BE4F695571BC034 = { isa = XCConfigurationList; buildConfigurations = (B9C3D9F7698D5A4A74B8CD8E, 9C26231157F80DE209CE8B3D,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+0E8A3AD980EC179856012B7E = { isa = PBXNativeTarget; buildConfigurationList = 8D8B67C81BE4F695571BC034; buildPhases = (BCE16DD0260827ECF338C787, 7561BFB015D8F536760CB671, 0189424A5A60FED329FA868E,); buildRules = (); dependencies = (); name = fitfood; productName = fitfood; productReference = 38A007151ABE87CC01A5B6E9; productType = "com.apple.product-type.application"; };
+98F54143AB4E86B28C3AFEE0 = { isa = PBXProject; attributes = { LastSwiftUpdateCheck = 2730; LastUpgradeCheck = 2730; TargetAttributes = { 0E8A3AD980EC179856012B7E = { CreatedOnToolsVersion = 27.3; ProvisioningStyle = Automatic; }; }; }; buildConfigurationList = 01DF1D3A7F02866ECA6BB742; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 64292B1C2B2E13EAD8788FC8; productRefGroup = FBDC4F23F93125BBEEAE800C; projectDirPath = ""; projectRoot = ""; targets = (0E8A3AD980EC179856012B7E,); };
+}; rootObject = 98F54143AB4E86B28C3AFEE0; }
